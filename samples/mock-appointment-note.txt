@@ -1,0 +1,9 @@
+FICTIONAL SAMPLE — Mock Appointment Note (not a real document)
+
+Patient name in this fictional example: A. Example.
+Appointment: Tuesday at 10:30 in the morning at the fictional Riverside Clinic, Room 3.
+Reason for visit in this fictional note: a routine check-up and blood pressure review.
+
+Please bring your insurance card, a list of current medication, and arrive fifteen minutes early for check-in. If you need to reschedule this fictional appointment, call the clinic reception at least one day before.
+
+After the visit, the fictional doctor advised a follow-up appointment in three months and daily walks after dinner.
