@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRIVATE-DOCUMENT-QA — Your Papers Stay On Your Device</title><style>body{font-family:system-ui,sans-serif;background:#0b1226;color:#f5f5f5;max-width:900px;margin:auto;padding:20px;font-size:19px}button,input{font-size:19px;padding:12px}#drop{border:2px dashed gold;padding:20px;margin:16px 0}pre{white-space:pre-wrap;background:#162040;padding:14px}</style></head>
+<body><h1>PRIVATE-DOCUMENT-QA — Your Papers Stay On Your Device</h1><p>Privacy-first document Q&A: your papers stay on your device.</p>
+<p><strong>Privacy note:</strong> Documents never leave your device. The lexical engine (qa-core.js) runs fully offline with zero downloads. PDF extraction uses pdf.js from a CDN and image OCR uses tesseract.js from a CDN — those libraries load from the internet on first use.</p>
+<div id="drop">Drag &amp; drop files here, or <input type="file" id="picker" multiple accept=".pdf,.txt,.md,.png,.jpg,.jpeg"> </div>
+<p>Built-in sample library is loaded by default: Mock Appliance Warranty (Fictional), Mock Appointment Note (Fictional), Mock Household Budget Note (Fictional)</p>
+<input id="q" style="width:75%" placeholder="Ask a question about your documents"><button id="ask">Ask</button>
+<h2>Answer</h2><pre id="answer">Ask a question to see an answer with source citations.</pre>
+<h2>Sources</h2><pre id="sources"></pre>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+<script src="qa-core.js"></script><script src="app.js"></script></body></html>
